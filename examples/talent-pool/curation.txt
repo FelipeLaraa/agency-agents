@@ -160,6 +160,7 @@ marketing-developer-community-builder|mkt|3|1|T|Cria e mantém comunidade de des
 marketing-douyin-strategist|mkt|4|1|R|Vídeo curto e vendas ao vivo no Douyin.
 marketing-email-strategist|mkt|3|1|U|E-mail marketing: sequências, segmentação, automação e entregabilidade.
 marketing-global-podcast-strategist|mkt|3|1|U|Posiciona, faz crescer e monetiza um podcast (Spotify, Apple, YouTube).
+marketing-cmo-reviewer|mkt|1|1|U|CMO revisor: confere se o plano do time de marketing vende, cabe no tempo e protege a marca. Aprova, devolve ou corta.
 marketing-growth-hacker|mkt|2|2|U|Aquisição rápida via experimentos, funis e loops virais.
 marketing-instagram-curator|mkt|4|1|U|Instagram: estética, formatos e engajamento.
 marketing-kuaishou-strategist|mkt|4|1|R|Vídeo curto e lives no Kuaishou.
